@@ -320,13 +320,3 @@ export default function Navbar() {
     </>
   );
 }
-
-/**
- * Dev tip:
- * To simulate logged-in:
- * localStorage.setItem("gdg_user", JSON.stringify({ name: "Sparky", avatarUrl: "" }))
- * location.reload()
- *
- * To logout:
- * localStorage.removeItem("gdg_user"); location.reload()
- */
